@@ -16,9 +16,9 @@
 
 
 <div align="center">
-
-  <a href="https://www.linkedin.com/in/abdallah-hussien-a6b841323">
-    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn"/>
+  
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"
+     width="38" alt="LinkedIn"/>
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="mailto:abdallahbayoud6@gmail.com">
