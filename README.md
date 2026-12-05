@@ -14,17 +14,27 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/abdallah-hussien-a6b841323">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="mailto:abdallahbayoud6@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-<a href="https://github.com/Abdallah-Hussien2">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+
+<div align="center">
+
+  <a href="https://www.linkedin.com/in/abdallah-hussien-a6b841323">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" alt="LinkedIn"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="mailto:abdallahbayoud6@gmail.com">
+    <img src="https://cdn.simpleicons.org/gmail/EA4335" width="38" alt="Email"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Abdallah-Hussien2">
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" alt="GitHub"/>
+  </a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/201146958730">
+    <img src="https://cdn.simpleicons.org/whatsapp/25D366" width="38" alt="WhatsApp"/>
+  </a>
 
 </div>
+
 
 ---
 
