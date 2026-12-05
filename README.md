@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./profile-banner.png" width="100%" alt="AI Banner"/>
+</div>
 <div align="center">
 
   <h1>ABDALLAH HUSSIEN</h1>
